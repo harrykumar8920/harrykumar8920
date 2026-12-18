@@ -262,13 +262,11 @@ I am always interested in connecting with:
 
 Let's share knowledge, build practical projects, and explore modern cloud technologies together.
 
-📧 **Email:** YOUR_EMAIL_ADDRESS
+📧 **Email:** devopshariom@gmail.com
 
-💼 **LinkedIn:** YOUR_LINKEDIN_PROFILE_URL
+💼 **LinkedIn:** https://www.linkedin.com/in/hariom-kumar-devops/
 
 🐙 **GitHub:** [Hariom Kumar](https://github.com/harrykumar8920)
-
----
 
 <p align="center">
   <h3 align="center">🚀 BUILD • AUTOMATE • SECURE • DEPLOY</h3>
